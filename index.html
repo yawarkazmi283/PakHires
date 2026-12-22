@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PakHires | Employment Across Pakistan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#home" class="brand">
+    <span class="brand-icon">✦</span>
+    <span>
+      <strong>PakHires</strong>
+      <small>Skills. Opportunities. A Stronger Pakistan.</small>
+    </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#jobs">Find Jobs</a>
+    <a href="#post-job">Post a Job</a>
+    <a href="#profile">Find Employment</a>
+    <a href="#about">About Us</a>
+    <a href="#contact" class="nav-button">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">PAKISTAN'S EMPLOYMENT PLATFORM</span>
+
+    <h1>PakHires</h1>
+
+    <h2>Connecting Pakistan's Talent with <span>Opportunities.</span></h2>
+
+    <p>
+      Find jobs, discover skilled professionals, and build a
+      better future — because skills matter, not just degrees.
+    </p>
+
+    <form class="search-bar" id="jobSearch">
+      <input id="searchInput" placeholder="Search jobs or skills...">
+
+      <select id="locationSearch">
+        <option value="">All Pakistan</option>
+        <option>Bahawalpur</option>
+        <option>Lahore</option>
+        <option>Karachi</option>
+        <option>Islamabad</option>
+        <option>Multan</option>
+        <option>Rawalpindi</option>
+      </select>
+
+      <button type="submit">Search Jobs</button>
+    </form>
+
+    <div class="trending">
+      <strong>Trending:</strong>
+      <span>Remote Jobs</span>
+      <span>IT & Software</span>
+      <span>Design</span>
+      <span>Teaching</span>
+      <span>Engineering</span>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-circle"></div>
+    <div class="pakistan-mark">☪</div>
+    <div class="hero-caption">
+      <strong>Talent has no boundaries.</strong>
+      <span>Opportunities across Pakistan.</span>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <article>
+    <span class="feature-icon">▣</span>
+    <h3>Find Jobs</h3>
+    <p>Discover opportunities across Pakistan.</p>
+  </article>
+
+  <article>
+    <span class="feature-icon">♟</span>
+    <h3>Find Talent</h3>
+    <p>Hire skilled professionals with ease.</p>
+  </article>
+
+  <article>
+    <span class="feature-icon">✪</span>
+    <h3>Skill-Based Hiring</h3>
+    <p>Your abilities matter.</p>
+  </article>
+
+  <article>
+    <span class="feature-icon">⌖</span>
+    <h3>Nationwide Access</h3>
+    <p>Opportunities in every city.</p>
+  </article>
+
+  <article>
+    <span class="feature-icon">♧</span>
+    <h3>Equal Opportunity</h3>
+    <p>No degree? No problem.</p>
+  </article>
+</section>
+
+<section class="action-cards">
+  <article class="action-card">
+    <h2>For Job Seekers</h2>
+    <p>Create your profile and discover employment opportunities.</p>
+    <a href="#profile" class="button">Create Your Profile →</a>
+  </article>
+
+  <article class="action-card">
+    <h2>For Employers</h2>
+    <p>Publish vacancies and connect directly with applicants.</p>
+    <a href="#post-job" class="button">Post a Job →</a>
+  </article>
+</section>
+
+<!-- JOB LISTINGS -->
+
+<section class="section" id="jobs">
+  <div class="section-heading">
+    <span class="eyebrow">EXPLORE OPPORTUNITIES</span>
+    <h2>Available Jobs</h2>
+    <p>Find work that matches your skills.</p>
+  </div>
+
+  <div class="job-grid" id="jobList"></div>
+
+  <p id="searchMessage" class="message"></p>
+</section>
+
+<!-- EMPLOYER REGISTRATION -->
+
+<section class="profile-section" id="post-job">
+  <div class="section-heading">
+    <span class="eyebrow">FOR EMPLOYERS</span>
+    <h2>Publish a Job Vacancy</h2>
+    <p>Tell Pakistan about the opportunity you are offering.</p>
+  </div>
+
+  <form class="main-form" id="employerForm">
+
+    <h3>Employer Information</h3>
+
+    <label>
+      Business or Employer Name *
+      <input name="business" required placeholder="Your business name">
+    </label>
+
+    <div class="form-grid">
+      <label>
+        Contact Number *
+        <input name="phone" type="tel" required
+          placeholder="+92 300 1234567">
+      </label>
+
+      <label>
+        City *
+        <select name="city" required>
+          <option value="">Select city</option>
+          <option>Bahawalpur</option>
+          <option>Lahore</option>
+          <option>Karachi</option>
+          <option>Islamabad</option>
+          <option>Multan</option>
+          <option>Rawalpindi</option>
+          <option>Other</option>
+        </select>
+      </label>
+    </div>
+
+    <h3>Job Information</h3>
+
+    <label>
+      Job Title *
+      <input name="title" required
+        placeholder="e.g. Graphic Designer">
+    </label>
+
+    <label>
+      Required Skills *
+      <input name="skills" required
+        placeholder="e.g. Photoshop, Graphic Design">
+    </label>
+
+    <div class="form-grid">
+      <label>
+        Employment Type *
+        <select name="type" required>
+          <option>Full-time</option>
+          <option>Part-time</option>
+          <option>Contract</option>
+          <option>Remote</option>
+          <option>Internship</option>
+        </select>
+      </label>
+
+      <label>
+        Salary
+        <input name="salary" placeholder="e.g. Rs. 40,000/month">
+      </label>
+    </div>
+
+    <label>
+      Job Description *
+      <textarea name="description" rows="5" required
+        placeholder="Describe the work, responsibilities and requirements..."></textarea>
+    </label>
+
+    <label class="consent">
+      <input type="checkbox" name="publicContact" required>
+      I agree to display this contact number publicly so job seekers
+      can call me about this vacancy.
+    </label>
+
+    <button type="submit" class="submit-button">
+      Publish Job Vacancy →
+    </button>
+
+    <div id="employerMessage" class="match-results"></div>
+  </form>
+</section>
+
+<!-- JOB SEEKER PROFILE -->
+
+<section class="profile-section" id="profile">
+  <div class="section-heading">
+    <span class="eyebrow">FOR JOB SEEKERS</span>
+    <h2>Let Employers Discover You</h2>
+    <p>Tell employers what you can do.</p>
+  </div>
+
+  <form class="main-form" id="candidateForm">
+
+    <h3>Personal Information</h3>
+
+    <div class="form-grid">
+      <label>
+        Full Name *
+        <input name="name" required placeholder="Your name">
+      </label>
+
+      <label>
+        Email
+        <input name="email" type="email" placeholder="you@example.com">
+      </label>
+
+      <label>
+        Phone Number *
+        <input name="phone" type="tel" required placeholder="+92">
+      </label>
+
+      <label>
+        City *
+        <input name="city" required placeholder="Your city">
+      </label>
+    </div>
+
+    <h3>Your Skills</h3>
+
+    <label>
+      Main Skill *
+      <input name="mainSkill" required
+        placeholder="e.g. Web Development">
+    </label>
+
+    <label>
+      Other Skills
+      <textarea name="skills" rows="3"
+        placeholder="HTML, CSS, JavaScript..."></textarea>
+    </label>
+
+    <div class="form-grid">
+      <label>
+        Experience
+        <select name="experience">
+          <option>Beginner</option>
+          <option>No professional experience</option>
+          <option>Less than 1 year</option>
+          <option>1–3 years</option>
+          <option>3–5 years</option>
+          <option>5+ years</option>
+        </select>
+      </label>
+
+      <label>
+        Education
+        <select name="education">
+          <option>No formal education</option>
+          <option>Primary</option>
+          <option>Matric</option>
+          <option>Intermediate</option>
+          <option>Diploma</option>
+          <option>Bachelor's</option>
+          <option>Master's or higher</option>
+        </select>
+      </label>
+    </div>
+
+    <label>
+      About Yourself
+      <textarea name="about" rows="4"
+        placeholder="Describe your abilities and experience..."></textarea>
+    </label>
+
+    <label class="consent">
+      <input type="checkbox" required>
+      I agree that my professional information may be shared
+      with relevant employers.
+    </label>
+
+    <button type="submit" class="submit-button">
+      Find Matching Jobs →
+    </button>
+
+    <div id="matchResults" class="match-results"></div>
+  </form>
+</section>
+
+<section class="section about-section" id="about">
+  <span class="eyebrow">OUR PURPOSE</span>
+  <h2>Skills. Opportunities. A Stronger Pakistan.</h2>
+  <p>
+    PakHires aims to connect talented individuals with meaningful
+    employment opportunities, regardless of educational background
+    or geographical location.
+  </p>
+</section>
+
+</main>
+
+<footer id="contact">
+  <h2>PakHires</h2>
+  <p>Connecting Pakistan's talent with opportunities.</p>
+  <p>© 2026 PakHires. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
